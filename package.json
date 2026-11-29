@@ -1,0 +1,1 @@
+{"name":"flex-fit-pro-demo","version":"1.0.0","private":true,"scripts":{"dev":"npx vite","build":"npx vite build","preview":"npx vite preview"},"devDependencies":{"vite":"^6.0.5"}}
